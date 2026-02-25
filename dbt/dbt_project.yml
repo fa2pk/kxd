@@ -1,0 +1,15 @@
+name: local_data_platform
+version: 1.0.0
+config-version: 2
+
+profile: local_clickhouse
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  local_data_platform:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,11 @@
+local_clickhouse:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      schema: dwh
+      host: clickhouse
+      port: 8123
+      user: analyst
+      password: analyst
+      secure: false
